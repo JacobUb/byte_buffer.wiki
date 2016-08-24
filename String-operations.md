@@ -6,7 +6,7 @@ bb.position # => 12
 bb.remaining # => 3
 bb.to_slice # => Slice[72, 101, 108, 108, 111, 32, 87, 111, 114, 108, 100, 10, 0, 0, 0]
 ```
-
+---
 Like all types that include IO, it supports encodings.
 ```crystal
 bb = ByteBuffer.new(30)
