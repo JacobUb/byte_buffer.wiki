@@ -1,3 +1,13 @@
+These methods read a type at the given index but don't increment the buffer's position and are not affected by its limit. They raise `IndexError` if the index is out of bounds or if there's not enough bytes between index and capacity to read a type of that size.
+```crystal
+bb = ByteBuffer.new(12)
+bb.write [123, 456, 789]
+bb.read 8, Int32 # => 789
+bb.read 0, Int32 # => 123
+bb.read 4, Int32 # => 456
+bb.read 9, Int32 # => Index out of bounds (IndexError)
+```
+
 |method|description|
 |:------------- |:-------------|
 |`read(index : Int)`|Reads a `UInt8` at `index`
