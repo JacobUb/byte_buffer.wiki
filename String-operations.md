@@ -17,4 +17,4 @@ bb.remaining # => 6
 bb.to_slice # => Slice[72, 0, 101, 0, 108, 0, 108, 0, 111, 0, 32, 0, 87, 0, 111, 0, 114, 0, 108, 0, 100, 0, 10, 0, 0, 0, 0, 0, 0, 0]
 ```
 
-For more information take a look at [IO's api](https://crystal-lang.org/api/IO.html)
+For more information take a look at [IO's API](https://crystal-lang.org/api/IO.html)
